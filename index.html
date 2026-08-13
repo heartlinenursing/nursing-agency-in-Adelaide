@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nursing Agency in Adelaide | Heartline Nursing</title>
+<meta name="description" content="Looking for a trusted nursing agency in Adelaide? Heartline Nursing offers caring, professional support tailored to your needs.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@300;400;500;600;700&display=swap');
+
+  :root{
+    --teal-900:#0B2A4A;
+    --teal-700:#14487D;
+    --teal-500:#2E6FB0;
+    --sage:#6FA8DC;
+    --sage-light:#E7F1FF;
+    --sand:#F4F8FC;
+    --amber:#3B82C4;
+    --amber-dark:#14487D;
+    --ink:#1B242E;
+    --ink-soft:#4B5D73;
+    --white:#FFFFFF;
+    --line:#D9E4F0;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0;}
+
+  body{
+    font-family:'Work Sans', sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    color:var(--teal-900);
+    line-height:1.15;
+    font-weight:600;
+  }
+
+  a{color:var(--teal-500);}
+
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px;}
+
+  /* NAV */
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:22px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .nav .logo{
+    font-family:'Fraunces', serif;
+    font-weight:700;
+    font-size:1.35rem;
+    color:var(--teal-900);
+    letter-spacing:-0.01em;
+  }
+  .nav .logo span{color:var(--amber-dark);}
+  .nav ul{
+    list-style:none;display:flex;gap:32px;
+  }
+  .nav ul a{
+    color:var(--ink-soft);
+    text-decoration:none;
+    font-size:0.95rem;
+    font-weight:500;
+  }
+  .nav ul a:hover{color:var(--teal-700);}
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(180deg, var(--sand) 0%, var(--white) 100%);
+    padding:70px 0 90px;
+  }
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:56px;
+    align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:0.78rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--amber-dark);
+    font-weight:600;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px;height:2px;
+    background:var(--amber);
+    display:inline-block;
+  }
+  .hero h1{
+    font-size:2.55rem;
+    margin-bottom:20px;
+  }
+  .hero p.lead{
+    font-size:1.08rem;
+    color:var(--ink-soft);
+    max-width:52ch;
+    margin-bottom:14px;
+  }
+  .hero-note{
+    margin-top:26px;
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:16px 18px;
+    max-width:52ch;
+  }
+  .hero-note .dot{
+    width:10px;height:10px;border-radius:50%;
+    background:var(--sage);
+    margin-top:6px;flex-shrink:0;
+  }
+  .hero-note p{font-size:0.92rem;color:var(--ink-soft);}
+
+  .hero-img-frame{
+    position:relative;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 24px 48px -20px rgba(11,42,74,0.35);
+  }
+  .hero-img-frame img{
+    width:100%;height:460px;object-fit:cover;
+  }
+  .hero-badge{
+    position:absolute;
+    bottom:18px;left:18px;
+    background:rgba(11,42,74,0.92);
+    color:var(--white);
+    padding:12px 16px;
+    border-radius:12px;
+    font-size:0.85rem;
+    display:flex;
+    gap:10px;
+    align-items:center;
+    backdrop-filter:blur(4px);
+  }
+  .hero-badge strong{font-family:'Fraunces',serif;font-size:1.1rem;display:block;color:var(--amber);}
+
+  /* SECTIONS */
+  section{padding:64px 0;}
+  .section-alt{background:var(--sand);}
+
+  .section-head{
+    max-width:64ch;
+    margin-bottom:34px;
+  }
+  .section-head h2{font-size:1.9rem;margin-bottom:14px;}
+  .section-head p{color:var(--ink-soft);font-size:1.02rem;}
+
+  p{margin-bottom:14px;color:var(--ink-soft);}
+  p:last-child{margin-bottom:0;}
+
+  .keyword-link{
+    color:var(--teal-700);
+    font-weight:600;
+    text-decoration:underline;
+    text-decoration-color:var(--sage);
+    text-underline-offset:3px;
+  }
+  .keyword-link:hover{color:var(--amber-dark);}
+
+  /* COMPARISON TABLE */
+  .compare{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0;
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+    margin-top:10px;
+  }
+  .compare-col{
+    padding:32px 30px;
+  }
+  .compare-col.en{background:var(--white);}
+  .compare-col.rn{background:var(--teal-700);}
+  .compare-col.rn h3, .compare-col.rn li, .compare-col.rn .role-tag{color:var(--white);}
+  .role-tag{
+    font-size:0.75rem;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--amber-dark);
+    margin-bottom:8px;
+    display:block;
+  }
+  .compare-col h3{font-size:1.4rem;margin-bottom:16px;}
+  .compare-col ul{list-style:none;}
+  .compare-col li{
+    position:relative;
+    padding-left:22px;
+    margin-bottom:12px;
+    font-size:0.95rem;
+    color:var(--ink-soft);
+  }
+  .compare-col.en li::before{
+    content:"—";
+    position:absolute;left:0;color:var(--sage);
+  }
+  .compare-col.rn li::before{
+    content:"—";
+    position:absolute;left:0;color:var(--amber);
+  }
+
+  /* MID IMAGE BAND */
+  .mid-image{
+    padding:0;
+  }
+  .mid-image-frame{
+    position:relative;
+    border-radius:0;
+    overflow:hidden;
+  }
+  .mid-image-frame img{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+  }
+  .mid-image-frame .overlay{
+    position:absolute;inset:0;
+    background:linear-gradient(90deg, rgba(11,42,74,0.85) 0%, rgba(11,42,74,0.25) 55%, rgba(11,42,74,0) 100%);
+    display:flex;
+    align-items:center;
+  }
+  .mid-image-frame .overlay-text{
+    color:var(--white);
+    max-width:440px;
+    padding:0 60px;
+  }
+  .mid-image-frame .overlay-text h3{
+    font-family:'Fraunces', serif;
+    font-size:1.6rem;
+    color:var(--white);
+    margin-bottom:12px;
+  }
+  .mid-image-frame .overlay-text p{
+    color:rgba(255,255,255,0.85);
+    font-size:0.95rem;
+  }
+
+  /* WHY CHOOSE / BENEFITS */
+  .grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    margin-top:8px;
+  }
+  .benefit-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:28px 24px;
+  }
+  .benefit-card .icon{
+    width:42px;height:42px;
+    border-radius:10px;
+    background:var(--sage-light);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:16px;
+  }
+  .benefit-card h3{font-size:1.1rem;margin-bottom:8px;}
+  .benefit-card p{font-size:0.92rem;margin-bottom:0;}
+
+  /* CONTACT */
+  .contact{
+    background:var(--teal-900);
+    color:var(--white);
+    text-align:center;
+    padding:80px 0;
+  }
+  .contact h2{
+    color:var(--white);
+    font-size:2.1rem;
+    margin-bottom:16px;
+  }
+  .contact p{
+    color:rgba(255,255,255,0.78);
+    max-width:52ch;
+    margin:0 auto 30px;
+    font-size:1.02rem;
+  }
+  .btn-contact{
+    display:inline-block;
+    background:var(--white);
+    color:var(--teal-900);
+    font-weight:700;
+    text-decoration:none;
+    padding:15px 38px;
+    border-radius:999px;
+    font-size:1rem;
+    transition:background 0.2s ease, transform 0.2s ease;
+  }
+  .btn-contact:hover{
+    background:var(--sage-light);
+    transform:translateY(-2px);
+  }
+
+  /* FOOTER */
+  footer{
+    background:var(--teal-900);
+    border-top:1px solid rgba(255,255,255,0.12);
+    padding:22px 0 30px;
+    text-align:center;
+  }
+  footer p{
+    color:rgba(255,255,255,0.55);
+    font-size:0.82rem;
+    margin:0;
+  }
+
+  @media (max-width: 860px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-img-frame img{height:320px;}
+    .compare{grid-template-columns:1fr;}
+    .grid-3{grid-template-columns:1fr;}
+    .mid-image-frame .overlay-text{padding:0 28px;max-width:100%;}
+    .hero h1{font-size:2rem;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%;">
+    <div class="logo" style="display:flex;align-items:center;gap:10px;">
+      <img src="heartline-logo.jpg" alt="Heartline Nursing logo" style="height:36px;width:36px;object-fit:contain;">
+      Heartline<span>Nursing</span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Nursing Careers in Australia</span>
+      <h1>Enrolled Nurse or Registered Nurse — What's the Real Difference?</h1>
+      <p class="lead">Choosing a nursing career, or hiring the right nursing staff, starts with understanding the roles clearly. Here's a simple, easy-to-follow guide that breaks down what enrolled nurses and registered nurses actually do in Australia.</p>
+    </div>
+    <div class="hero-img-frame">
+      <img src="https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?w=1000&auto=format&fit=crop&q=80" alt="Registered nurse in Australia wearing a stethoscope">
+    </div>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Understanding the Roles of ENs and RNs</h2>
+      <p>Both roles matter deeply in the healthcare system, but they are not the same job.</p>
+    </div>
+    <p style="max-width:78ch;">Many people searching for nursing careers, or families looking for home care support, often ask about the <a href="https://heartlinenursing.com.au/blogs/difference-between-enrolled-nurse-and-registered-nurse-australia" class="keyword-link">difference between enrolled nurse and registered nurse</a> roles in Australia. On the surface, both wear scrubs, work in hospitals or aged care homes, and care for patients every day. But their training, responsibilities and scope of practice are quite different, and knowing this difference helps you make better career choices or better hiring decisions.</p>
+    <p style="max-width:78ch;">In simple terms, an Enrolled Nurse (EN) completes a shorter course and works under the supervision of a Registered Nurse, while a Registered Nurse (RN) completes a full university degree and can work more independently, take on complex clinical decisions, and lead patient care.</p>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Enrolled Nurse and Registered Nurse: Key Differences</h2>
+    </div>
+    <div class="compare">
+      <div class="compare-col en">
+        <span class="role-tag">Enrolled Nurse (EN)</span>
+        <h3>Diploma-Level, Supervised Care</h3>
+        <ul>
+          <li>Usually completes a Diploma of Nursing, about 18 months to 2 years</li>
+          <li>Works under the guidance of a Registered Nurse or doctor</li>
+          <li>Handles day-to-day patient care: hygiene, mobility, basic wound care, vital signs</li>
+          <li>Can give some medications, depending on extra training and state rules</li>
+          <li>A great entry point into a long-term nursing career</li>
+        </ul>
+      </div>
+      <div class="compare-col rn">
+        <span class="role-tag">Registered Nurse (RN)</span>
+        <h3>Degree-Level, Independent Practice</h3>
+        <ul>
+          <li>Completes a Bachelor of Nursing degree, usually 3 years</li>
+          <li>Registered with AHPRA and can work with more independence</li>
+          <li>Assesses patients, plans care, manages complex health conditions</li>
+          <li>Can administer a full range of medications and treatments</li>
+          <li>Often supervises Enrolled Nurses and coordinates care teams</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADELAIDE AGENCY SECTION -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Find Reliable Nursing Staff in Adelaide</h2>
+      <p>Whether you understand the difference now or you're simply looking for reliable staff, the next step is finding people you can trust.</p>
+    </div>
+    <p style="max-width:78ch;">If you run an aged care home, hospital ward, disability service or private practice, working with a dependable <a href="https://heartlinenursing.com.au/" class="keyword-link">nursing agency in Adelaide</a> makes staffing far less stressful. A good agency does the hard work for you — checking qualifications, verifying AHPRA registration, and matching the right Enrolled Nurse or Registered Nurse to your specific shift and setting.</p>
+    <p style="max-width:78ch;">Heartline Nursing connects South Australian healthcare providers with experienced, compassionate nursing professionals across Adelaide, so your patients always receive safe and consistent care, even during last-minute shift gaps or seasonal staff shortages.</p>
+  </div>
+</section>
+
+<!-- OPPORTUNITIES -->
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What Makes Heartline Nursing Different?</h2>
+    </div>
+    <p style="max-width:78ch;">If you are already qualified as an EN or RN, finding suitable work opportunities can be an important next step. Heartline Nursing is a <a href="https://heartlinenursing.com.au/" class="keyword-link">nursing agency in Adelaide</a> supporting qualified healthcare professionals with flexible work opportunities across South Australia.</p>
+    <p style="max-width:78ch;">We work with healthcare organisations that need dependable nursing and care staff for different settings, including:</p>
+    <ul style="max-width:78ch;padding-left:20px;margin-bottom:14px;color:var(--ink-soft);">
+      <li>Hospitals and clinics</li>
+      <li>Aged care facilities</li>
+      <li>Community care</li>
+      <li>Disability support</li>
+      <li>Home care services</li>
+    </ul>
+    <p style="max-width:78ch;">Our focus is on matching qualified professionals with suitable opportunities while providing ongoing support throughout the process.</p>
+  </div>
+</section>
+
+<!-- CONTACT US -->
+<section class="contact">
+  <div class="wrap">
+    <h2>Let's Connect You With the Right Nursing Opportunity</h2>
+    <p>Have questions about nursing opportunities or staffing solutions in Adelaide? Our team is here to help.</p>
+    <p>Whether you're a qualified EN or RN looking for work or a healthcare organisation looking for dependable staff, get in touch with Heartline Nursing today.</p>
+    <a href="https://heartlinenursing.com.au/contact" class="btn-contact">Contact Us</a>
+  </div>
+</section>
+
+<footer>
+
+</footer>
+
+</body>
+</html>
